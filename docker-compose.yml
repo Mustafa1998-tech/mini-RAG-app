@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./vector_store:/app/vector_store
+      - ./docs:/app/docs
+    environment:
+      - PORT=8000
+    restart: unless-stopped
+    # Uncomment the following lines if you want to run with GPU support
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: 1
+    #           capabilities: [gpu]

@@ -1,0 +1,21 @@
+This is a sample document for testing the Mini RAG application.
+
+The Mini RAG (Retrieval-Augmented Generation) application is a local AI system that allows you to ask questions about your documents using natural language, without needing any API keys or cloud services.
+
+Features of the Mini RAG application:
+1. 100% Local execution - No internet connection required after setup
+2. Free and open-source - Uses open-source models and libraries
+3. Easy setup with Docker or Python
+4. Supports Markdown and text files
+5. Built with FastAPI for the backend
+6. Uses sentence-transformers for embeddings
+7. Uses GPT4All for language generation
+8. Uses FAISS for vector similarity search
+
+The application works by:
+1. Ingesting your documents and creating embeddings
+2. Storing the embeddings in a vector database (FAISS)
+3. When you ask a question, it retrieves relevant documents
+4. It uses a local language model to generate an answer based on the retrieved context
+
+This is a simple demonstration of how RAG systems work locally without requiring expensive cloud services or API keys.
